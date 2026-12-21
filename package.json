@@ -1,0 +1,13 @@
+{
+  "name": "andrealopes-modas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Landing page da Andréa Lopes · Moda Feminina (Uberlândia) — vitrine, condicional e atendimento pelo WhatsApp.",
+  "scripts": {
+    "start": "node tests/serve.cjs 4173",
+    "test": "node tests/smoke.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

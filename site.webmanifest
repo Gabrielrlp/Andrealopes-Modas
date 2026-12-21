@@ -1,0 +1,10 @@
+{
+  "name": "Andréa Lopes · Moda Feminina",
+  "short_name": "Andréa Lopes",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#f8f5f0",
+  "theme_color": "#f8f5f0",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
